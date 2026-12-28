@@ -1,0 +1,5 @@
+# Salin file ini menjadi application-local.properties (sudah masuk .gitignore)
+# Jalankan dengan: mvn spring-boot:run -Dspring-boot.run.profiles=local
+spring.datasource.url=jdbc:mysql://localhost:3306/db_warung_bu_wiwi?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Jakarta
+spring.datasource.username=root
+spring.datasource.password=Sun3@Rise
